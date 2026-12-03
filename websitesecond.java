@@ -23,11 +23,11 @@ public class websitesecond {
 		
 		// Login by username
 		WebElement username = driver.findElement(By.xpath("//input[@autocomplete='username']"));
-		username.sendKeys("admin");
+		username.sendKeys("username");
 		
 		// Login by password
 		WebElement pwd = driver.findElement(By.xpath("//input[@type='password']"));
-		pwd.sendKeys("admin@123");
+		pwd.sendKeys("password");
 		
 		// Click on sign in securely
 		WebElement signin = driver.findElement(By.xpath("//button[@class='admin-primary-button']"));
